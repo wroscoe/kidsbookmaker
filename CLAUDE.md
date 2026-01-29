@@ -1,0 +1,1 @@
+for python: use uv to install and run python packages  "uv add <package_name>", "uv run <pythonfile.py>"

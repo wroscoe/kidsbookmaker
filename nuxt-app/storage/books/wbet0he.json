@@ -1,0 +1,72 @@
+{
+  "id": "wbet0he",
+  "title": "My Kids Book",
+  "size": {
+    "width": 8,
+    "height": 8,
+    "bleed": 0.125,
+    "unit": "in"
+  },
+  "fonts": [
+    "Arial"
+  ],
+  "pages": [
+    {
+      "id": "3ecmfh8",
+      "elements": [
+        {
+          "type": "image",
+          "id": "453f40y",
+          "src": "/uploads/5hP7jGNKzYsgEspT59x1G.png",
+          "position": {
+            "x": 50,
+            "y": 50
+          },
+          "dimensions": {
+            "width": 200,
+            "height": 200
+          },
+          "objectFit": "contain"
+        },
+        {
+          "type": "text",
+          "id": "57ajeb1",
+          "content": "Enter your text here",
+          "position": {
+            "x": 50,
+            "y": 50
+          },
+          "dimensions": {
+            "width": 300,
+            "height": 100
+          },
+          "fontSize": 24,
+          "fontFamily": "Arial",
+          "color": "#000000",
+          "alignment": "left"
+        }
+      ]
+    },
+    {
+      "id": "5b8qd7d",
+      "elements": [
+        {
+          "type": "image",
+          "id": "qe35prx",
+          "src": "/uploads/w7ln91B7p6eUlF3ZXwsyV.jpeg",
+          "position": {
+            "x": 50,
+            "y": 50
+          },
+          "dimensions": {
+            "width": 200,
+            "height": 200
+          },
+          "objectFit": "contain"
+        }
+      ]
+    }
+  ],
+  "createdAt": "2025-08-26T15:14:42.033Z",
+  "updatedAt": "2025-08-26T15:15:23.097Z"
+}
